@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Mahesh Pothan Allu 👋
 
-<!--
-**Pothanallu/Pothanallu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer passionate about full-stack development, Android, and AI/ML. I build practical projects that solve real problems.
 
-Here are some ideas to get you started:
+## 🛠 Tech Stack
+- **Languages:** Java, Python, JavaScript, PHP, SQL
+- **Frontend:** HTML, CSS, JavaScript, React
+- **Mobile:** Android Studio, Room, SQLite
+- **Tools:** Git, GitHub, VS Code
+- **Cloud & DevOps:** AWS (learning), Google Apps Script
+- **Interests:** AI/ML, Automation, DevOps
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured Projects
+- **Nova AI Companion** – AI-powered Telegram companion
+- **NewsSphere AI** – Automated technology news digest
+- **Money Owner** – Personal finance management app
+- **VBusPass** – Digital college transport platform
+- **Parkinson's Disease Classification** – Hybrid ML models
+- **Bone Fracture Classification** – Deep learning on medical images
+
+## 📫 Connect
+- LinkedIn: [www.linkedin.com/in/mahesh-pothan-allu]
+- Email: [maheshpothanallu@gmail.com]
