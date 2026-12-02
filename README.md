@@ -12,7 +12,7 @@ Software developer passionate about full-stack development, Android, and AI/ML. 
 
 ## 🚀 Featured Projects
 - **Nova AI Companion** – AI-powered Telegram companion
-- **NewsSphere AI** – Automated technology news digest
+-  **Daily Tech Digest** – Automated technology news digest
 - **Money Owner** – Personal finance management app
 - **VBusPass** – Digital college transport platform
 - **Parkinson's Disease Classification** – Hybrid ML models
